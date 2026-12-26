@@ -1,0 +1,18 @@
+{
+ "M02": {
+  "rtol": 1e-05,
+  "note": "the reference comes from an interior point solver; portfolio weights agree to about 1e-6"
+ },
+ "H07": {
+  "note": "upstream bug: the loop that sets starting values overwrites the fixed I(0) = 0.01 with 0.05, so its printed results (as_run) belong to I(0) = 0.05; 'intended' was obtained by fixing I(0) = 0.01 again after building the upstream model. Local optimum."
+ },
+ "R05": {
+  "note": "the objective is parmest's: half the mean squared error. Bootstrap estimates with rate > 3 or a negative asymptote (7 of 200) are not compared, because the fit no longer depends on the rate there; for the same reason the upper confidence limit of the rate is solver dependent. Local optimum."
+ },
+ "R07": {
+  "note": "bids from 3 conditional scenarios are not unique, so their out-of-sample profit is not compared"
+ },
+ "R03": {
+  "note": "the port repeats the SPO+ training; the reference regret is that of the upstream run"
+ }
+}
